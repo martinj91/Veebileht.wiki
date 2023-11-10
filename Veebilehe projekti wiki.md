@@ -7,11 +7,15 @@ Veebilehe eesmärk on tutvustada ja reklaamida meie väljamõeldud rakendust, mi
 **Rühmaliikmed:**
 
 Sander Sirge
+
 Hans Harald Peep
+
 Martin Jaani
 
 **Tööjaotus**
 
-Sander Sirge: Ava- ehk kodulehekülje arendamine ning kogu projekti üldise väljanägemise disain
-Martin Jaani: Hinnakirja alamlehekülje disain ja arendus
-Hans harald Peep: Rakenduse täpsema ning detailsema tutvustuse alamlehekülg
+Sander Sirge: Ava- ehk kodulehekülje arendamine, piltide lisamine, disain ning kogu projekti üldise väljanägemise arendamine. (Navigeerimisriba, hoverfunktsioonid nuppudele, pildid, kontaktivorm, Google Maps kaart.)
+
+Martin Jaani: Hinnakirja alamlehekülje disain ja arendus.
+
+Hans harald Peep: Rakenduse täpsema ning detailsema tutvustuse alamlehekülg.
