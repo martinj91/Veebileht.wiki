@@ -16,6 +16,6 @@ Martin Jaani
 
 Sander Sirge: Ava- ehk kodulehekülje arendamine, piltide lisamine, disain ning kogu projekti üldise väljanägemise arendamine. (Navigeerimisriba, hoverfunktsioonid nuppudele, pildid, kontaktivorm, Google Maps kaart.)
 
-Martin Jaani: Hinnakirja alamlehekülje disain ja arendus.
+Martin Jaani: Hinnakirja alamlehekülje disain ja arendus. Tabelid erinevate plaanide funktsionaalsuse ja hindade võrdlusest. Suunamine iga funktsiooni kirjeldusele.
 
 Hans harald Peep: Rakenduse täpsema ning detailsema tutvustuse alamlehekülg.
