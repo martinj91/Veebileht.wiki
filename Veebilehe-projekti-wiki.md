@@ -18,4 +18,4 @@ Sander Sirge: Ava- ehk kodulehekülje arendamine, piltide lisamine, disain ning 
 
 Martin Jaani: Hinnakirja alamlehekülje disain ja arendus. Tabelid erinevate plaanide funktsionaalsuse ja hindade võrdlusest. Suunamine iga funktsiooni kirjeldusele.
 
-Hans harald Peep: Rakenduse täpsema ning detailsema tutvustuse alamlehekülg.
+Hans harald Peep: Rakenduse täpsema ning detailsema tutvustuse alamlehekülg. Rakenduse funktsionaalsuste tabel ning seletused.
